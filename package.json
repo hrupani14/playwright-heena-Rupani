@@ -1,0 +1,48 @@
+{
+  "name": "flipkart-automation",
+  "version": "1.0.0",
+  "description": "End-to-end test automation for Flipkart-like e-commerce store using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project=\"Mobile Chrome\" --project=\"Mobile Safari\"",
+    "test:tablet": "playwright test --project=iPad",
+    "test:all-browsers": "playwright test --project=chromium --project=firefox --project=webkit",
+    "test:report": "playwright show-report test-results/html-report",
+    "test:serial": "playwright test --workers=1",
+    "test:parallel": "playwright test --workers=4",
+    "test:smoke": "playwright test --grep \"@smoke\"",
+    "test:e2e": "playwright test --grep \"@e2e\"",
+    "test:headed:chrome": "playwright test --headed --project=chromium",
+    "test:debug:serial": "playwright test --debug --workers=1",
+    "install:browsers": "playwright install",
+    "install:deps": "playwright install-deps",
+    "codegen": "playwright codegen https://www.flipkart.com",
+    "trace:viewer": "playwright show-trace"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e-commerce",
+    "flipkart",
+    "end-to-end",
+    "e2e",
+    "page-object-model"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^20.19.33"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
